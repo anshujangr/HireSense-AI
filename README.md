@@ -255,4 +255,4 @@ GitHub:
 
 # ⭐ Project Vision
 
-Cogniview AI aims to simulate realistic AI-powered interview experiences for students and developers by combining conversational AI, machine learning evaluation, voice interaction, and semantic analysis into a scalable interview preparation platform.
+Hiresense AI aims to simulate realistic AI-powered interview experiences for students and developers by combining conversational AI, machine learning evaluation, voice interaction, and semantic analysis into a scalable interview preparation platform.
