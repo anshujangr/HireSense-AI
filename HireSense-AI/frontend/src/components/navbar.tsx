@@ -29,7 +29,7 @@ export default function Navbar() {
             className="w-9 h-9 object-contain transition-transform duration-300 group-hover:scale-110"
           />
           <span className="text-white text-base font-semibold tracking-wide">
-            Cogni<span className="text-[#8E2DE2]">View</span>{" "}
+            Hire<span className="text-[#8E2DE2]">Sense</span>{" "}
             <span className="text-fuchsia-500">AI</span>
           </span>
         </div>

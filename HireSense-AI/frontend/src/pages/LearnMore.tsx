@@ -17,7 +17,7 @@ export default function LearnMore() {
           <h1 className="text-5xl md:text-6xl font-bold mb-6">
             About{" "}
             <span className="bg-gradient-to-r from-[#E83464] to-[#8E2DE2] bg-clip-text text-transparent">
-              CogniView AI
+              HireSense AI
             </span>
           </h1>
 

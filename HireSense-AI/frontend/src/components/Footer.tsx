@@ -8,7 +8,7 @@ export default function Footer() {
         <div>
           <h2 className="text-white text-2xl font-bold mb-3">
             <span className="bg-gradient-to-r from-[#E83464] to-[#8E2DE2] bg-clip-text text-transparent">
-              CogniView AI
+              HireSense AI
             </span>
           </h2>
 
@@ -59,7 +59,7 @@ export default function Footer() {
       {/* 🔥 BOTTOM BAR */}
       <div className="text-center text-xs py-5 border-t border-white/10 text-gray-500">
         <span className="bg-gradient-to-r from-[#E83464] to-[#8E2DE2] bg-clip-text text-transparent font-medium">
-          © {new Date().getFullYear()} CogniView AI
+          © {new Date().getFullYear()} HireSense AI
         </span>{" "}
         — AI Interview Platform
       </div>
